@@ -1,0 +1,14 @@
+{
+  "name": "boardgame-kotlin-ticket-to-ride",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Kotlin Ticket to Ride module and its Vue front",
+  "homepage": "https://github.com/HMHamster88/boardgame-kotlin-ticket-to-ride",
+  "type": "module",
+  "workspaces": [
+    "front"
+  ],
+  "scripts": {
+    "build-front": "npm run build -w front"
+  }
+}
