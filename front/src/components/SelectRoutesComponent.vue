@@ -18,7 +18,7 @@
 <script setup lang="ts">
 import { OIcon } from '@oruga-ui/oruga-next';
 import { removeElement } from 'boardgame-web-common';
-import type { TicketToRideFieldType } from 'ticket-to-ride-back';
+import type { TicketToRideFieldType } from '../domain';
 import { computed, type PropType } from 'vue';
 import { routesImages } from './graphics/images';
 

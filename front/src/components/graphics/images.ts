@@ -1,4 +1,4 @@
-import { TicketToRideFieldType, TrainType } from 'ticket-to-ride-back'
+import { TicketToRideFieldType, TrainType } from '../../domain'
 import EUROPE from '../../assets/fields/EUROPE/EUROPE.webp'
 import USSR from '../../assets/fields/USSR/USSR.webp'
 import { europeRouteImages } from './europeRoutesImages'

@@ -17,7 +17,7 @@
 import { OField, OSelect, OSwitch } from '@oruga-ui/oruga-next';
 
 import type { GameAction } from 'boardgame-web-common';
-import { TicketToRideFieldType, type TicketToRideGameSettings } from 'ticket-to-ride-back';
+import { TicketToRideFieldType, type TicketToRideGameSettings } from '../domain';
 import { computed, type PropType } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { fieldsImages } from './graphics/images';

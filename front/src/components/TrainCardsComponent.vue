@@ -24,7 +24,7 @@
 
 <script setup lang="ts">
 import { recordEntries } from 'boardgame-web-common';
-import { TrainType, type TrainCards } from 'ticket-to-ride-back';
+import { TrainType, type TrainCards } from '../domain';
 import { type PropType } from 'vue';
 import { trainCardsImages } from './graphics/images';
 

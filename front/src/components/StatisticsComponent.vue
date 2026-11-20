@@ -35,7 +35,7 @@
 <script setup lang="ts">
 
 import type { Game } from 'boardgame-web-common';
-import { longestPathPoints, pointsByRailLength, stationPoints, type BuiledPathStats, type PlayerStatistics, type RouteStatistics, type TicketToRideGameSettings, type TicketToRideGameStatistics } from 'ticket-to-ride-back';
+import { longestPathPoints, pointsByRailLength, stationPoints, type BuiledPathStats, type PlayerStatistics, type RouteStatistics, type TicketToRideGameSettings, type TicketToRideGameStatistics } from '../domain';
 import { type PropType } from 'vue';
 import { useI18n } from 'vue-i18n';
 

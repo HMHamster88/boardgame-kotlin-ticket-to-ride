@@ -104,7 +104,7 @@ import {
     type TicketToRidePlayerPrivateState,
     type TicketToRidePublicGameState,
     type TrainCards
-} from 'ticket-to-ride-back';
+} from '../domain';
 
 import { OButton, useOruga } from '@oruga-ui/oruga-next';
 import { computed, ref, type PropType } from 'vue';

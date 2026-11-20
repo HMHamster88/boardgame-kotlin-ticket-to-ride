@@ -12,7 +12,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TrainCards, TrainType } from 'ticket-to-ride-back';
+import type { TrainCards, TrainType } from '../domain';
 import { type PropType } from 'vue';
 import { trainCardsImages } from './graphics/images';
 

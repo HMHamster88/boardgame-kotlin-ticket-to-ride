@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [
     vue(),
     federation({
-      name: 'catan',
+      name: 'ticket_to_ride',
       filename: 'remoteEntry.js',
       exposes: {
         './front': './src/index.ts',
@@ -20,9 +20,6 @@ export default defineConfig({
         },
         'boardgame-web-common': {
           generate: false
-        },
-        'ticket-to-ride-back': {
-
         },
         '@oruga-ui/oruga-next': {
           generate: false

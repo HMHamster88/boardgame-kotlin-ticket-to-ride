@@ -1,5 +1,5 @@
 import type { PlayerGameInstanceSettings, PlayerGameSettings } from "boardgame-web-common/front";
-import type { TrainType } from "ticket-to-ride-back";
+import type { TrainType } from '../domain';
 
 export interface SelectableTrainCard {
     type: TrainType

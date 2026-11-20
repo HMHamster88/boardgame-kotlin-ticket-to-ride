@@ -23,7 +23,7 @@
 </template>
 
 <script setup lang="ts">
-import { TrainType } from 'ticket-to-ride-back';
+import { TrainType } from '../domain';
 import { computed, ref, type PropType } from 'vue';
 import { trainCardsImages } from './graphics/images';
 
