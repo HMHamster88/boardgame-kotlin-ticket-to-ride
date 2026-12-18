@@ -2,6 +2,7 @@ import type { GameFrontService, PlayerGameInstanceSettings, PlayerGameSettings }
 import type { Component } from "vue";
 
 import GameView from "./components/GameView.vue";
+import GameIcon from "./components/GameIcon.vue";
 import PlayerComponent from "./components/PlayerComponent.vue";
 import Settings from "./components/Settings.vue";
 import StatisticsComponent from "./components/StatisticsComponent.vue";
@@ -16,6 +17,7 @@ const playerGameInstanceSettingsMigrations: ObjectMigration<TicketToRidePlayerGa
 
 export class TicketToRideFrontService implements GameFrontService {
 
+    gameIconComponent: Component = GameIcon
     playerSettingsComponent: Component | undefined = PlayerGameSettingsComponent
     createOrMigratePlayerGameSettings: ((settings: PlayerGameSettings | undefined) => PlayerGameSettings) | undefined =
         (settings: PlayerGameSettings | undefined) => {
